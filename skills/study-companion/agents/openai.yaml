@@ -1,0 +1,6 @@
+interface:
+  display_name: "Study Companion"
+  short_description: "Make study guides, mind maps, and course-specific quizzes"
+  default_prompt: "Use $study-companion to turn my course notes into a concise study guide and a mind map, then quiz me one question at a time."
+policy:
+  allow_implicit_invocation: true

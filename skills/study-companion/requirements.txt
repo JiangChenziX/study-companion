@@ -1,0 +1,5 @@
+# Publishing and basic slide/PDF extraction. See the repository README for optional tools.
+python-docx>=1.1
+Pillow>=10
+python-pptx>=1.0
+PyMuPDF>=1.24

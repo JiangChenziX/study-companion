@@ -1,0 +1,24 @@
+{
+  "course": "Algebra",
+  "language": "en",
+  "title": "Difference of squares",
+  "label": "Factoring practice",
+  "blocks": [
+    ["title", "Difference of squares"],
+    ["重点", "Look for two perfect squares separated by a minus sign."],
+    ["eq", [{"sup":["a","2"]}, " − ", {"sup":["b","2"]}, " = (a − b)(a + b)"]],
+    ["h", "Worked example"],
+    ["p", "Factor 9x² − 25. The square roots of the two square terms are 3x (up to sign) and 5, so the factors are (3x − 5)(3x + 5)."],
+    ["技巧", "Expand the product. The two middle terms cancel."],
+    ["易错", "The same pattern does not factor a sum of squares over the real numbers."],
+    ["自测", "Factor 16y² − 49 and check your answer."],
+    ["答案", "(4y − 7)(4y + 7). The cross terms are −28y and +28y."]
+  ],
+  "maps": [
+    ["Difference of squares", [
+      ["Recognize", ["Two squares", "A minus sign"]],
+      ["Factor", ["Identify a and b", "Multiply (a − b) by (a + b)"]],
+      ["Check", ["Expand", "Confirm that the middle terms cancel"]]
+    ]]
+  ]
+}
